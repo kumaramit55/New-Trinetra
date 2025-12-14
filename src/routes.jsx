@@ -26,9 +26,7 @@ const routes = createBrowserRouter([
       { path: "payroll-and-operations", element: <Payroll /> },
       { path: "recruitment", element: <Recruitment /> },
       { path: "/contracting", element: <StaffingSolutions/> },
-  
       { path: "/consultation-audit", element: <ConsultationAudit /> },
-      { path: "licensing", element: <Licensing /> },
       { path: "job-opportunities", element: <JobOpportunities /> },
       { path: "resources", element: <Resources /> },
       { path: "about-us", element: <AboutUs /> },

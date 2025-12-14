@@ -8,8 +8,11 @@ import {
   FaUserCheck,
   FaRegClock,
   FaBriefcase,
-  FaCheckCircle,
+  FaUserCog,
+  FaClipboardCheck,
+  FaIndustry,
 } from "react-icons/fa";
+
 import { NavLink } from "react-router-dom";
 
 export default function StaffingSolutions() {
@@ -66,141 +69,126 @@ export default function StaffingSolutions() {
           compliance, and execution discipline.
         </p>
       </section>
-      {/* ================= WHY TO US US ================= */}
-      <section class="py-5 bg-light">
-        <div class="container">
-          <div class="text-center mb-5">
-            <h2 class="fw-bold text-primary text-uppercase">
-              Why Organizations Choose Trinetra for Contract Staffing
-            </h2>
-            <p class="text-muted mt-2">
-              Flexible workforce solutions with speed, compliance, and
-              operational confidence.
-            </p>
-          </div>
-
-          <div class="row g-4">
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-primary shadow-sm h-100">
-                <h5 class="fw-semibold">Flexible Workforce Deployment</h5>
-                <p class="text-muted mb-0">
-                  Scale your workforce up or down quickly based on project and
-                  business requirements.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-success shadow-sm h-100">
-                <h5 class="fw-semibold">Quick Onboarding & Replacement</h5>
-                <p class="text-muted mb-0">
-                  Faster hiring, onboarding, and immediate replacements to
-                  ensure uninterrupted operations.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-warning shadow-sm h-100">
-                <h5 class="fw-semibold">End-to-End Compliance Management</h5>
-                <p class="text-muted mb-0">
-                  Complete statutory compliance covering PF, ESI, labor laws,
-                  and contractual obligations.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-info shadow-sm h-100">
-                <h5 class="fw-semibold">Risk & Cost Optimization</h5>
-                <p class="text-muted mb-0">
-                  Reduced administrative burden, controlled costs, and minimized
-                  employment-related risks.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* ================= CORE CAPABILITIES ================= */}
       <section className="container my-5">
-        <div className="row g-4">
-          {/* BLUE COLLAR */}
-          <div className="col-lg-6">
-            <div className="h-100 p-4 border rounded">
-              <h3 className="fw-bold mb-3">Blue Collar Staffing</h3>
-              <p className="text-secondary mb-4">
-                Dependable, safety-trained manpower for operational and
-                on-ground roles where reliability and compliance are critical.
-              </p>
+  <div className="row g-4">
 
-              <ul className="list-unstyled">
-                {[
-                  {
-                    icon: <FaTools />,
-                    text: "Certified technicians, operators, drivers, helpers",
-                  },
-                  {
-                    icon: <FaUserShield />,
-                    text: "Labour law compliance & safety documentation",
-                  },
-                  {
-                    icon: <FaBolt />,
-                    text: "Rapid deployment for urgent workforce needs",
-                  },
-                  {
-                    icon: <FaTruck />,
-                    text: "Flexible short-term and long-term engagement models",
-                  },
-                ].map((item, i) => (
-                  <li key={i} className="d-flex align-items-start mb-3">
-                    <span className="text-primary me-3 fs-5">{item.icon}</span>
-                    <span className="text-secondary">{item.text}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
+    {/* BLUE COLLAR */}
+    <div className="col-lg-4">
+      <div className="h-100 p-4 border rounded">
+        <h3 className="fw-bold mb-3">Blue Collar Staffing</h3>
+        <p className="text-secondary mb-4">
+          Dependable, safety-trained manpower for operational and
+          on-ground roles where reliability and compliance are critical.
+        </p>
 
-          {/* WHITE COLLAR */}
-          <div className="col-lg-6">
-            <div className="h-100 p-4 border rounded">
-              <h3 className="fw-bold mb-3">White Collar Staffing</h3>
-              <p className="text-secondary mb-4">
-                Structured hiring for professional and leadership roles that
-                require expertise, accountability, and cultural alignment.
-              </p>
+        <ul className="list-unstyled">
+          {[
+            {
+              icon: <FaTools />,
+              text: "Certified technicians, operators, drivers, helpers",
+            },
+            {
+              icon: <FaUserShield />,
+              text: "Labour law compliance & safety documentation",
+            },
+            {
+              icon: <FaBolt />,
+              text: "Rapid deployment for urgent workforce needs",
+            },
+            {
+              icon: <FaTruck />,
+              text: "Flexible short-term and long-term engagement models",
+            },
+          ].map((item, i) => (
+            <li key={i} className="d-flex align-items-start mb-3">
+              <span className="text-primary me-3 fs-5">{item.icon}</span>
+              <span className="text-secondary">{item.text}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
 
-              <ul className="list-unstyled">
-                {[
-                  {
-                    icon: <FaUserTie />,
-                    text: "Experienced professionals across functions",
-                  },
-                  {
-                    icon: <FaUserCheck />,
-                    text: "Rigorous screening and role-fit assessment",
-                  },
-                  {
-                    icon: <FaRegClock />,
-                    text: "Reduced hiring timelines with controlled processes",
-                  },
-                  {
-                    icon: <FaBriefcase />,
-                    text: "Permanent, contract & contract-to-hire models",
-                  },
-                ].map((item, i) => (
-                  <li key={i} className="d-flex align-items-start mb-3">
-                    <span className="text-primary me-3 fs-5">{item.icon}</span>
-                    <span className="text-secondary">{item.text}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
+    {/* GREY COLLAR */}
+    <div className="col-lg-4">
+      <div className="h-100 p-4 border rounded">
+        <h3 className="fw-bold mb-3">Grey Collar Staffing</h3>
+        <p className="text-secondary mb-4">
+          Skilled and semi-skilled workforce bridging operational execution
+          and supervisory responsibilities across industries.
+        </p>
+
+        <ul className="list-unstyled">
+          {[
+            {
+              icon: <FaUserCog />,
+              text: "Supervisors, site coordinators, team leaders",
+            },
+            {
+              icon: <FaClipboardCheck />,
+              text: "Process-driven execution & reporting",
+            },
+            {
+              icon: <FaIndustry />,
+              text: "Manufacturing, logistics & facility operations",
+            },
+            {
+              icon: <FaRegClock />,
+              text: "Scalable workforce with structured shift management",
+            },
+          ].map((item, i) => (
+            <li key={i} className="d-flex align-items-start mb-3">
+              <span className="text-primary me-3 fs-5">{item.icon}</span>
+              <span className="text-secondary">{item.text}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    {/* WHITE COLLAR */}
+    <div className="col-lg-4">
+      <div className="h-100 p-4 border rounded">
+        <h3 className="fw-bold mb-3">White Collar Staffing</h3>
+        <p className="text-secondary mb-4">
+          Structured hiring for professional and leadership roles that
+          require expertise, accountability, and cultural alignment.
+        </p>
+
+        <ul className="list-unstyled">
+          {[
+            {
+              icon: <FaUserTie />,
+              text: "Experienced professionals across functions",
+            },
+            {
+              icon: <FaUserCheck />,
+              text: "Rigorous screening and role-fit assessment",
+            },
+            {
+              icon: <FaRegClock />,
+              text: "Reduced hiring timelines with controlled processes",
+            },
+            {
+              icon: <FaBriefcase />,
+              text: "Permanent, contract & contract-to-hire models",
+            },
+          ].map((item, i) => (
+            <li key={i} className="d-flex align-items-start mb-3">
+              <span className="text-primary me-3 fs-5">{item.icon}</span>
+              <span className="text-secondary">{item.text}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 
       {/* ================= PROCESS ================= */}
       <section className="bg-light py-5">
@@ -313,6 +301,62 @@ export default function StaffingSolutions() {
                 </div>
               </div>
             ))}
+          </div>
+        </div>
+      </section>
+      {/* ================= WHY TO US US ================= */}
+      <section class="py-5 bg-light">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="fw-bold text-primary text-uppercase">
+              Why Organizations Choose Trinetra for Contract Staffing
+            </h2>
+            <p class="text-muted mt-2">
+              Flexible workforce solutions with speed, compliance, and
+              operational confidence.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-primary shadow-sm h-100">
+                <h5 class="fw-semibold">Flexible Workforce Deployment</h5>
+                <p class="text-muted mb-0">
+                  Scale your workforce up or down quickly based on project and
+                  business requirements.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-success shadow-sm h-100">
+                <h5 class="fw-semibold">Quick Onboarding & Replacement</h5>
+                <p class="text-muted mb-0">
+                  Faster hiring, onboarding, and immediate replacements to
+                  ensure uninterrupted operations.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-warning shadow-sm h-100">
+                <h5 class="fw-semibold">End-to-End Compliance Management</h5>
+                <p class="text-muted mb-0">
+                  Complete statutory compliance covering PF, ESI, labor laws,
+                  and contractual obligations.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-info shadow-sm h-100">
+                <h5 class="fw-semibold">Risk & Cost Optimization</h5>
+                <p class="text-muted mb-0">
+                  Reduced administrative burden, controlled costs, and minimized
+                  employment-related risks.
+                </p>
+              </div>
+            </div>
           </div>
         </div>
       </section>

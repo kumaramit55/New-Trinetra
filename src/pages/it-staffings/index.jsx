@@ -136,61 +136,7 @@ function ItStaffings() {
         </div>
       </section>
 
-      <section class="py-5 bg-light">
-        <div class="container">
-          <div class="text-center mb-5">
-            <h2 class="fw-bold text-primary text-uppercase">
-              Why Organizations Choose Trinetra for IT Staffing
-            </h2>
-            <p class="text-muted mt-2">
-              Reliable IT talent solutions built for speed, quality, and
-              scalability.
-            </p>
-          </div>
-
-          <div class="row g-4">
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-primary shadow-sm h-100">
-                <h5 class="fw-semibold">Specialized IT Talent Pool</h5>
-                <p class="text-muted mb-0">
-                  Access to pre-screened IT professionals across development,
-                  infrastructure, cloud, and support roles.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-success shadow-sm h-100">
-                <h5 class="fw-semibold">Faster Hiring Turnaround</h5>
-                <p class="text-muted mb-0">
-                  Streamlined sourcing and screening processes to meet urgent IT
-                  staffing requirements.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-warning shadow-sm h-100">
-                <h5 class="fw-semibold">Technical Screening & Validation</h5>
-                <p class="text-muted mb-0">
-                  Skill-based evaluation ensuring candidates meet your project
-                  and technology stack requirements.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-info shadow-sm h-100">
-                <h5 class="fw-semibold">Compliance-Ready Workforce</h5>
-                <p class="text-muted mb-0">
-                  Payroll, statutory compliance, and contractor management
-                  handled end-to-end.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* ================= WHAT WE DO ================= */}
       <section className="bg-light py-5">
@@ -252,6 +198,61 @@ function ItStaffings() {
               </div>
             </div>
           ))}
+        </div>
+      </section>
+      <section class="py-5 bg-light">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="fw-bold text-primary text-uppercase">
+              Why Organizations Choose Trinetra for IT Staffing
+            </h2>
+            <p class="text-muted mt-2">
+              Reliable IT talent solutions built for speed, quality, and
+              scalability.
+            </p>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-primary shadow-sm h-100">
+                <h5 class="fw-semibold">Specialized IT Talent Pool</h5>
+                <p class="text-muted mb-0">
+                  Access to pre-screened IT professionals across development,
+                  infrastructure, cloud, and support roles.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-success shadow-sm h-100">
+                <h5 class="fw-semibold">Faster Hiring Turnaround</h5>
+                <p class="text-muted mb-0">
+                  Streamlined sourcing and screening processes to meet urgent IT
+                  staffing requirements.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-warning shadow-sm h-100">
+                <h5 class="fw-semibold">Technical Screening & Validation</h5>
+                <p class="text-muted mb-0">
+                  Skill-based evaluation ensuring candidates meet your project
+                  and technology stack requirements.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-info shadow-sm h-100">
+                <h5 class="fw-semibold">Compliance-Ready Workforce</h5>
+                <p class="text-muted mb-0">
+                  Payroll, statutory compliance, and contractor management
+                  handled end-to-end.
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 

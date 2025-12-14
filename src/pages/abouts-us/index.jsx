@@ -17,13 +17,9 @@ function InfoSections() {
         { IconComponent: BullseyeIcon, title: "Staffing" },
         { IconComponent: SearchIcon, title: "Recruitment" },
         { IconComponent: DollarIcon, title: "Payroll & Operations" },
+        
       ],
-      subTitle: "Geographies We Serve",
-      flags: [
-        { IconComponent: GlobbeIcon, title: "India" },
-        { IconComponent: GlobbeIcon, title: "GCC" },
-        { IconComponent: GlobbeIcon, title: "Europe" },
-      ],
+      
     },
     {
       title: "Industries We Serve",
@@ -34,19 +30,17 @@ function InfoSections() {
         { IconComponent: BankingIcon, title: "Healthcare & Pharmaceutical" },
         { IconComponent: BankingIcon, title: "Industrial & Manufacturing" },
         { IconComponent: BankingIcon, title: "Logistics & Transportation" },
-        { IconComponent: BankingIcon, title: "Media & Entertainment" },
+    
       ],
     },
     {
       title: "Roles We Hire",
       items: [
-        { IconComponent: LaptopCode, title: "Software Developer" },
-        { IconComponent: LaptopCode, title: "Cloud Engineer" },
-        { IconComponent: UserIcon, title: "Business Analyst" },
-        { IconComponent: LaptopCode, title: "Web Developer" },
-        { IconComponent: LaptopCode, title: "JavaScript Developer" },
-        { IconComponent: UserIcon, title: "Back-End Support" },
-      ],
+  { IconComponent: UserIcon, title: "Business Development Executive" },
+  { IconComponent: UserIcon, title: "Field Sales Executive" },
+  { IconComponent: UserIcon, title: "Field Operation Executive" },
+],
+
     },
   ];
 

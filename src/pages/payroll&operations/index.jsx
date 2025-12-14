@@ -91,73 +91,7 @@ function Payroll() {
         </div>
       </section>
 
-      {/* ================= WHY CHOOSE TRINETRA FOR PAYROLL ================= */}
-      <section
-        className="py-5"
-        style={{ background: "linear-gradient(180deg, #0d3b66, #0a2c4d)" }}
-      >
-        <div className="container text-white">
-          <div className="text-center mb-5">
-            <h2 className="fw-bold text-uppercase">
-              Why Organizations Choose Trinetra for Payroll
-            </h2>
-            <p
-              className="text-light mt-2"
-              style={{ maxWidth: "720px", margin: "0 auto" }}
-            >
-              Payroll operations demand accuracy, compliance, and absolute
-              reliability. Trinetra delivers governance-driven payroll you can
-              trust.
-            </p>
-          </div>
-
-          <div className="row g-4">
-            <div className="col-md-6">
-              <div className="p-4 h-100 bg-white text-dark rounded shadow-sm">
-                <h6 className="fw-semibold mb-2">
-                  Compliance-First Payroll Operations
-                </h6>
-                <p className="mb-0">
-                  Every payroll cycle is executed with statutory discipline
-                  covering PF, ESI, TDS, and labour law requirements.
-                </p>
-              </div>
-            </div>
-
-            <div className="col-md-6">
-              <div className="p-4 h-100 bg-white text-dark rounded shadow-sm">
-                <h6 className="fw-semibold mb-2">
-                  Multi-Level Accuracy Controls
-                </h6>
-                <p className="mb-0">
-                  Structured validations and approvals ensure error-free salary
-                  computation and disbursement.
-                </p>
-              </div>
-            </div>
-
-            <div className="col-md-6">
-              <div className="p-4 h-100 bg-white text-dark rounded shadow-sm">
-                <h6 className="fw-semibold mb-2">Audit-Ready Documentation</h6>
-                <p className="mb-0">
-                  Complete payroll records, filings, and reports maintained for
-                  internal audits and regulatory inspections.
-                </p>
-              </div>
-            </div>
-
-            <div className="col-md-6">
-              <div className="p-4 h-100 bg-white text-dark rounded shadow-sm">
-                <h6 className="fw-semibold mb-2">Employee Query Resolution</h6>
-                <p className="mb-0">
-                  Dedicated payroll support ensuring timely resolution of
-                  employee queries and pay-related concerns.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* ================= WHAT WE MANAGE ================= */}
       <section className="container my-5">
@@ -244,7 +178,73 @@ function Payroll() {
           ))}
         </div>
       </section>
+   {/* ================= WHY CHOOSE TRINETRA FOR PAYROLL ================= */}
+      <section
+        className="py-5"
+        style={{ background: "linear-gradient(180deg, #0d3b66, #0a2c4d)" }}
+      >
+        <div className="container text-white">
+          <div className="text-center mb-5">
+            <h2 className="fw-bold text-uppercase">
+              Why Organizations Choose Trinetra for Payroll
+            </h2>
+            <p
+              className="text-light mt-2"
+              style={{ maxWidth: "720px", margin: "0 auto" }}
+            >
+              Payroll operations demand accuracy, compliance, and absolute
+              reliability. Trinetra delivers governance-driven payroll you can
+              trust.
+            </p>
+          </div>
 
+          <div className="row g-4">
+            <div className="col-md-6">
+              <div className="p-4 h-100 bg-white text-dark rounded shadow-sm">
+                <h6 className="fw-semibold mb-2">
+                  Compliance-First Payroll Operations
+                </h6>
+                <p className="mb-0">
+                  Every payroll cycle is executed with statutory discipline
+                  covering PF, ESI, TDS, and labour law requirements.
+                </p>
+              </div>
+            </div>
+
+            <div className="col-md-6">
+              <div className="p-4 h-100 bg-white text-dark rounded shadow-sm">
+                <h6 className="fw-semibold mb-2">
+                  Multi-Level Accuracy Controls
+                </h6>
+                <p className="mb-0">
+                  Structured validations and approvals ensure error-free salary
+                  computation and disbursement.
+                </p>
+              </div>
+            </div>
+
+            <div className="col-md-6">
+              <div className="p-4 h-100 bg-white text-dark rounded shadow-sm">
+                <h6 className="fw-semibold mb-2">Audit-Ready Documentation</h6>
+                <p className="mb-0">
+                  Complete payroll records, filings, and reports maintained for
+                  internal audits and regulatory inspections.
+                </p>
+              </div>
+            </div>
+
+            <div className="col-md-6">
+              <div className="p-4 h-100 bg-white text-dark rounded shadow-sm">
+                <h6 className="fw-semibold mb-2">Employee Query Resolution</h6>
+                <p className="mb-0">
+                  Dedicated payroll support ensuring timely resolution of
+                  employee queries and pay-related concerns.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
       {/* ================= FINAL CTA ================= */}
       <section
         className="py-5"

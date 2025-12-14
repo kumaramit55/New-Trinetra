@@ -130,59 +130,7 @@ export default function RecruitmentPage() {
         Temporary Staffing • Permanent Hiring • RPO • Compliance-Driven
         Recruitment
       </section>
-      {/* WHY TO CHOOSE US */}
-      <section class="py-5 bg-light">
-        <div class="container">
-          <div class="text-center mb-5">
-            <h2 class="fw-bold text-primary text-uppercase">
-              Why Organizations Choose Trinetra
-            </h2>
-            <p class="text-muted mt-2">
-              Trusted by organizations for expertise, reliability, and
-              compliance.
-            </p>
-          </div>
-
-          <div class="row g-4">
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-primary shadow-sm h-100">
-                <h5 class="fw-semibold">Proven Staffing Expertise</h5>
-                <p class="text-muted mb-0">
-                  Industry-tested recruitment processes delivering the right
-                  talent.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-success shadow-sm h-100">
-                <h5 class="fw-semibold">Dedicated Client Support</h5>
-                <p class="text-muted mb-0">
-                  Single point of contact ensuring accountability and clarity.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-warning shadow-sm h-100">
-                <h5 class="fw-semibold">100% Compliant Payroll</h5>
-                <p class="text-muted mb-0">
-                  Statutory, tax, and payroll compliance handled end-to-end.
-                </p>
-              </div>
-            </div>
-
-            <div class="col-md-6">
-              <div class="p-4 bg-white border-start border-4 border-info shadow-sm h-100">
-                <h5 class="fw-semibold">Transparent Processes</h5>
-                <p class="text-muted mb-0">
-                  Ethical operations with complete visibility and reporting.
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      
 
       {/* WHAT WE OFFER */}
       <section className="section">
@@ -336,7 +284,59 @@ export default function RecruitmentPage() {
 </section> */}
 
       
+{/* WHY TO CHOOSE US */}
+      <section class="py-5 bg-light">
+        <div class="container">
+          <div class="text-center mb-5">
+            <h2 class="fw-bold text-primary text-uppercase">
+              Why Organizations Choose Trinetra
+            </h2>
+            <p class="text-muted mt-2">
+              Trusted by organizations for expertise, reliability, and
+              compliance.
+            </p>
+          </div>
 
+          <div class="row g-4">
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-primary shadow-sm h-100">
+                <h5 class="fw-semibold">Proven Staffing Expertise</h5>
+                <p class="text-muted mb-0">
+                  Industry-tested recruitment processes delivering the right
+                  talent.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-success shadow-sm h-100">
+                <h5 class="fw-semibold">Dedicated Client Support</h5>
+                <p class="text-muted mb-0">
+                  Single point of contact ensuring accountability and clarity.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-warning shadow-sm h-100">
+                <h5 class="fw-semibold">100% Compliant Payroll</h5>
+                <p class="text-muted mb-0">
+                  Statutory, tax, and payroll compliance handled end-to-end.
+                </p>
+              </div>
+            </div>
+
+            <div class="col-md-6">
+              <div class="p-4 bg-white border-start border-4 border-info shadow-sm h-100">
+                <h5 class="fw-semibold">Transparent Processes</h5>
+                <p class="text-muted mb-0">
+                  Ethical operations with complete visibility and reporting.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
       {/* CTA */}
       <section className="cta-box">
         <h2 className="fw-bold mb-3">

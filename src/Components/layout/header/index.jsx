@@ -80,6 +80,15 @@ const Header = () => {
                     IT Staffing Solution
                   </NavLink>
                 </li>
+                <li>
+                  <NavLink
+                    className="dropdown-item"
+                    to="/contracting"
+                    onClick={closeDropdown}
+                  >
+                    Contractual Staffing
+                  </NavLink>
+                </li>
 
                 <li>
                   <NavLink
@@ -91,15 +100,7 @@ const Header = () => {
                   </NavLink>
                 </li>
 
-                <li>
-                  <NavLink
-                    className="dropdown-item"
-                    to="/licensing"
-                    onClick={closeDropdown}
-                  >
-                    Licensing
-                  </NavLink>
-                </li>
+                
 
                 <li>
                   <NavLink
@@ -121,15 +122,7 @@ const Header = () => {
                   </NavLink>
                 </li>
 
-                <li>
-                  <NavLink
-                    className="dropdown-item"
-                    to="/contracting"
-                    onClick={closeDropdown}
-                  >
-                    Contracting Staff
-                  </NavLink>
-                </li>
+                
               </ul>
             </li>
 
