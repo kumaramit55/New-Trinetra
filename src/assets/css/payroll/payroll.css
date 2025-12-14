@@ -1,0 +1,189 @@
+/* Payroll Operations Section */
+.payroll-operations {
+  max-width: 1200px;
+  margin: auto;
+  padding: 30px 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.payroll-operations h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+/* Operations Layout */
+.operations-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* Operation Card */
+.operation-card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 25px 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.operation-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* Step Number Circle */
+.step-number {
+  position: absolute;
+  top: -15px;
+  left: 20px;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: #002452;
+  color: white;
+  font-weight: bold;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+/* Card Heading & Text */
+.operation-card h3 {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: #34495e;
+}
+
+.operation-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+/* Responsive tweak for mobile */
+@media (max-width: 500px) {
+  .operation-card {
+    text-align: center;
+    padding-top: 40px;
+  }
+
+  .step-number {
+    top: -10px;
+    left: calc(50% - 17.5px);
+  }
+}
+
+
+
+.why-choose-section {
+  background: #f9fafc; 
+}
+
+.custom-heading {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222;
+  text-transform: capitalize;
+  margin-bottom: 2rem;
+}
+
+.image-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 8px;
+}
+
+.image-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+
+/* Hero Section */
+.hero-section {
+  height: 450px;
+}
+
+.hero-img {
+  height: 100%;
+  filter: brightness(50%);
+  transition: transform 0.6s ease;
+}
+
+.hero-section:hover .hero-img {
+  transform: scale(1.05);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(4px);
+}
+
+/* Benefit Cards */
+.benefit-card {
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.benefit-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 1.5rem 2.5rem rgba(0, 0, 0, 0.15);
+}
+
+.benefit-icon {
+  font-size: 3rem;
+  color: #0d6efd;
+  text-shadow: 0 4px 10px rgba(13, 110, 253, 0.2);
+}
+
+/* Service Cards */
+.service-card {
+  transition: all 0.3s ease;
+}
+
+.service-card:hover {
+  background: #f8f9fa;
+  transform: translateY(-8px);
+  box-shadow: 0 1.25rem 2rem rgba(0, 0, 0, 0.1);
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  margin: 0 auto;
+  max-width: 800px;
+}
+
+.timeline-step {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+}
+
+.timeline-number {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #0d6efd;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 1rem;
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.3);
+}
+
+.timeline-content h5 {
+  margin-bottom: 0.3rem;
+}
